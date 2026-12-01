@@ -1,0 +1,26 @@
+x_cm,z_cm,V_med_V,sigma_V_V,zona
+-2.5,0.0,9.27,0.0942,Eje X (lado largo 30.5 cm)
+-2.0,0.0,9.05,0.0924,Eje X (lado largo 30.5 cm)
+-1.5,0.0,8.91,0.0913,Eje X (lado largo 30.5 cm)
+-1.0,0.0,8.81,0.0905,Eje X (lado largo 30.5 cm)
+0.0,0.0,6.3,0.0704,"Centro / Origen (0, 0)"
+1.0,0.0,8.5,0.088,Eje X (lado largo 30.5 cm)
+1.5,0.0,8.87,0.091,Eje X (lado largo 30.5 cm)
+2.0,0.0,9.12,0.093,Eje X (lado largo 30.5 cm)
+2.5,0.0,9.5,0.096,Eje X (lado largo 30.5 cm)
+0.0,-2.5,6.16,0.0693,Eje Z (lado corto 20.5 cm)
+0.0,-2.0,7.86,0.0829,Eje Z (lado corto 20.5 cm)
+0.0,-1.5,8.28,0.0862,Eje Z (lado corto 20.5 cm)
+0.0,-1.0,8.33,0.0866,Eje Z (lado corto 20.5 cm)
+0.0,1.0,8.43,0.0874,Eje Z (lado corto 20.5 cm)
+0.0,1.5,8.23,0.0858,Eje Z (lado corto 20.5 cm)
+0.0,2.0,7.53,0.0802,Eje Z (lado corto 20.5 cm)
+0.0,2.5,6.8,0.0744,Eje Z (lado corto 20.5 cm)
+-2.0,-2.0,8.15,0.0852,Esquina diagonal
+-2.0,2.0,7.65,0.0812,Esquina diagonal
+2.0,-2.0,8.33,0.0866,Esquina diagonal
+2.0,2.0,7.67,0.0814,Esquina diagonal
+-4.0,0.0,9.95,0.0996,Punto externo (validacion)
+4.0,0.0,9.05,0.0924,Punto externo (validacion)
+0.0,-4.0,4.82,0.0586,Punto externo (validacion)
+0.0,4.0,5.56,0.0645,Punto externo (validacion)
